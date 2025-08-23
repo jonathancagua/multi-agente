@@ -1,0 +1,41 @@
+[tool.poetry]
+name = "tp3-agentes-rag3"
+version = "0.1.0"
+description = "TP3 – Sistema de agentes por persona sobre RAG (Streamlit + Pinecone + Groq)"
+authors = ["Jonathan <jonathan.cagua@gmail.com>"]
+readme = "README.md"
+packages = [{ include = "*" }]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.12"
+
+# UI y entorno
+streamlit = ">=1.33"
+python-dotenv = ">=1.0,<2.0"
+
+# LangChain stack
+langchain = ">=0.2"
+langchain-community = ">=0.2"
+langchain-text-splitters = ">=0.2"
+langchain-groq = ">=0.1.5"
+langchain-pinecone = ">=0.1.2"
+
+fastembed = ">=0.3"
+sentence-transformers = "==2.2.2"
+transformers = "==4.40.2"
+torch = "==2.2.2"
+
+pinecone = ">=5.0.1"
+
+# Loaders de documentos
+pypdf = ">=4"
+pymupdf = "^1.26.3"
+docx2txt = "^0.9"
+
+numpy = "<2.0"
+
+groq = ">=0.12"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
